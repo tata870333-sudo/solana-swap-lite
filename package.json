@@ -1,0 +1,13 @@
+{
+  "name": "solana-swap-lite",
+  "version": "1.0.0",
+  "description": "Swap any Solana token in 3 lines. Zero dependencies, no RPC node. Best price via Jupiter Ultra.",
+  "main": "index.js",
+  "bin": { "solana-swap-lite": "cli.js" },
+  "files": ["index.js", "cli.js", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "keywords": ["solana", "swap", "jupiter", "jup", "dex", "token", "trading", "bot", "sol", "usdc", "bonk", "defi", "web3", "crypto", "aggregator", "termux", "zero-dependency"],
+  "license": "MIT",
+  "repository": { "type": "git", "url": "git+https://github.com/tata870333-sudo/solana-swap-lite.git" },
+  "homepage": "https://github.com/tata870333-sudo/solana-swap-lite#readme"
+}
